@@ -1,0 +1,22 @@
+# Ambiente e segredos
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs e temporários
+*.log
+.DS_Store

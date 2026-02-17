@@ -1,0 +1,21 @@
+# Não enviar para a imagem Docker
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.git/
+.env
+.env.*
+!.env.example
+*.md
+!README.md
+bot.py
+scanner.py
+analyzer.py
+telegram_sender.py
+test_run.py
+check_telegram.py
+*.txt
+!requirements.txt
+!requirements-cloud.txt
